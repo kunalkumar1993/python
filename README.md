@@ -1,2 +1,2 @@
 # python
-Implementation of matplotlib 
+Implementation of numpy, matplotlib, pandas 
